@@ -8,30 +8,30 @@ name `Furman University`); whole-bbox figures shown for contrast._
 
 | Metric | Value |
 |---|---|
-| walkable ways | 594 |
-| network km | 55.63 |
-| graph nodes | 4603 |
-| graph edges | 5012 |
-| junctions | 757 |
-| dead ends | 162 |
+| walkable ways | 635 |
+| network km | 56.25 |
+| graph nodes | 4733 |
+| graph edges | 5153 |
+| junctions | 796 |
+| dead ends | 179 |
 | components | 5 |
-| largest component nodes | 4506 |
-| largest component pct | 97.9 |
+| largest component nodes | 4636 |
+| largest component pct | 98.0 |
 | orphan islands | 4 |
 | orphan nodes | 97 |
 | near miss gaps | 2 |
 
-_Whole query bbox for contrast: 19 components, 89.1% in the largest, 1008 orphan nodes — the extra islands are off-campus fringe._
+_Whole query bbox for contrast: 19 components, 89.3% in the largest, 1008 orphan nodes — the extra islands are off-campus fringe._
 
 
 ## Completeness (on campus)
 
 | Metric | Value |
 |---|---|
-| buildings | 80 |
+| buildings | 82 |
 | buildings named | 57 |
-| entrances | 60 |
-| steps ways | 13 |
+| entrances | 77 |
+| steps ways | 15 |
 
 ## Orphan path islands (4)
 
@@ -72,7 +72,7 @@ A path dead-ends within 8 m of a path it never joins. Almost always a missing sh
 | Thoreau Cabin | `building=yes` | [open](https://www.openstreetmap.org/way/315968551) |
 | Younts Conference Center | `building=yes` | [open](https://www.openstreetmap.org/way/59433928) |
 
-## On campus, no name (23)
+## On campus, no name (25)
 
 Unsearchable and unroutable-to until named.
 
@@ -85,7 +85,9 @@ Unsearchable and unroutable-to until named.
 | `building=detached` | [34.92117, -82.44165](https://www.openstreetmap.org/#map=19/34.92117/-82.44165) | [open](https://www.openstreetmap.org/way/946155487) |
 | `building=university` | [34.92126, -82.44490](https://www.openstreetmap.org/#map=19/34.92126/-82.44490) | [open](https://www.openstreetmap.org/way/976486682) |
 | `building=yes` | [34.92132, -82.44334](https://www.openstreetmap.org/#map=19/34.92132/-82.44334) | [open](https://www.openstreetmap.org/way/689246921) |
+| `building=roof` | [34.92224, -82.44197](https://www.openstreetmap.org/#map=19/34.92224/-82.44197) | [open](https://www.openstreetmap.org/way/1574865392) |
 | `building=greenhouse` | [34.92244, -82.43975](https://www.openstreetmap.org/#map=19/34.92244/-82.43975) | [open](https://www.openstreetmap.org/way/303790663) |
+| `building=roof` | [34.92320, -82.44055](https://www.openstreetmap.org/#map=19/34.92320/-82.44055) | [open](https://www.openstreetmap.org/way/1574865393) |
 | `building=yes` | [34.92349, -82.44429](https://www.openstreetmap.org/#map=19/34.92349/-82.44429) | [open](https://www.openstreetmap.org/way/59433955) |
 | `building=yes` | [34.92354, -82.44382](https://www.openstreetmap.org/#map=19/34.92354/-82.44382) | [open](https://www.openstreetmap.org/way/59434114) |
 | `building=yes` | [34.92383, -82.44443](https://www.openstreetmap.org/#map=19/34.92383/-82.44443) | [open](https://www.openstreetmap.org/way/304698333) |
